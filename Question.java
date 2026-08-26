@@ -44,7 +44,7 @@ public class Question {
         double withdrawAmount = input.nextDouble();
 
         account.withdraw(withdrawAmount);
-        account.displayBalance();
+        account.displayBalance(); 
 
         input.close();
     }

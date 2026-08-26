@@ -1,26 +1,30 @@
 import java.util.Scanner;
-class Account{
+
+class Banking {
     double balance;
-    void deposite (double amount){
+
+    void deposite(double amount){
         if (amount > 0) {
             balance = balance + amount;
-            System.out.println("amount deposite succesfully.")
+            System.out.println("amount deposite succesfully.");
             
         }else{
-            system.out.println("invalid deposit succesfully");
+            
+            System.out.println("invalid deposit succesfully");
         }
     }
-}
+
 void withdraw(double amount){
     if (amount <= 0 ){
         System.out.println("invalid withdrawl amount");
 
     }else if ( amount > balance ) {
-        System.out.println("insufficent Balance")
+        System.out.println("insufficent Balance");
 
     }else
     {
-        System.out.println("Amount withdrawn succesfully")
+        balance = balance - amount;
+        System.out.println("Amount withdrawn succesfully");
     }
 }
 
@@ -28,23 +32,26 @@ void displayBalance(){
 
     System.out.println("current balance:Rs" + balance);
 }
+}
+ public class Question1{
+    public static void main (String[] args){
+      
 
- public class Question{
-    public static void main (String{} args){
-        double amount;
-        system.out.println("Enter The amount");
-        Scanner input = new Account();
+        Scanner input = new Scanner(System.in);
+        Banking account = new Banking();
 
         System.out.print("Enter deposite amount");
         double depositeAmount = input.nextDouble();
 
         account.deposite(depositeAmount);
-        account.displayBlancec();
+        account.displayBalance();
 
-        System.out.print("Enter Withrawamount")
-        double withdrawAmount = input.nextdouble();
+        System.out.print("Enter Withrawamount");
+        double withdrawAmount = input.nextDouble();
         
         account.withdraw(withdrawAmount);
-        account.displaybalance();
+        account.displayBalance();
+
+        input.close();
     }
 }
